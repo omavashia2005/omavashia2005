@@ -34,7 +34,7 @@ Hi! I'm Om! I build stuff.
 [rust-lang/rust-clippy](https://github.com/rust-lang/rust-clippy) 
 
 * [#17902](https://github.com/rust-lang/rust-clippy/pull/17902) Add call_missing_target_feature restriction and MIR lints
-* [#18165](https://github.com/rust-lang/rust-clippy/pull/17902) Add unnecessary_split_off lint (from Issue [4953](https://github.com/rust-lang/rust-clippy/issues/4953) and PR [14814](https://github.com/rust-lang/rust-clippy/pull/14814))
+* [#18165](https://github.com/rust-lang/rust-clippy/pull/18165) Add unnecessary_split_off lint (from Issue [4953](https://github.com/rust-lang/rust-clippy/issues/4953) and PR [14814](https://github.com/rust-lang/rust-clippy/pull/14814))
 
 [cloudflare/pingora](https://github.com/cloudflare/pingora) 
 [#926](https://github.com/cloudflare/pingora/pull/926) Finishing TODO in pingora-header-serde for checking if path is a file + avoiding panics on unwrap
