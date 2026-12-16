@@ -20,8 +20,6 @@ Hi! I'm Om! I build stuff.
 [.sct](https://github.com/omavashia2005/.sct): Never commit your secrets again with .sct, a MacOS Keychain-backed vault for all your env variables.
 
 ### Open Source
-#### Merged
-
 [rust-lang/rust-clippy](https://github.com/rust-lang/rust-clippy) - [#17902](https://github.com/rust-lang/rust-clippy/pull/17902) Add call_missing_target_feature restriction and MIR lints
 
 [apache/texera](https://github.com/apache/texera) - [#9020](https://github.com/apache/texera/pull/9020) refactor(frontend): drop unused generated protobuf TypeScript
